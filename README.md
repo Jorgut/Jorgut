@@ -1,4 +1,4 @@
-<img src="assets/profile/hero.svg" width="100%" alt="Kaspian: architecture, agent systems and local tools. Blueprint-style hero with a line drawing of a spatial system.">
+<img src="assets/profile/hero-city.webp" width="100%" alt="Altankhuu Jorgutyn: architecture, agent systems and local tools. Dark 3D city map with a Skill Atlas scan panel.">
 
 <p align="center">
   <a href="https://altn.vision">altn.vision</a> &nbsp;·&nbsp;
