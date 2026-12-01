@@ -10,12 +10,12 @@
 ## Projects
 
 <p align="center">
-  <a href="https://github.com/Jorgut/skill-atlas"><img src="assets/profile/tile-skill-atlas.svg" width="49%" alt="Skill Atlas: a local-first agent environment atlas."></a>
-  <a href="https://github.com/Jorgut/flowcue"><img src="assets/profile/tile-flowcue.svg" width="49%" alt="FlowCue: a menu bar workflow for Codex tasks."></a>
+  <a href="https://github.com/Jorgut/skill-atlas"><img src="assets/profile/card-skill-atlas.webp" width="49%" alt="Skill Atlas: a local-first map of your agent environment."></a>
+  <a href="https://github.com/Jorgut/flowcue"><img src="assets/profile/card-flowcue.webp" width="49%" alt="FlowCue: queue and review Codex tasks from the macOS menu bar."></a>
 </p>
 <p align="center">
-  <a href="https://altn.vision"><img src="assets/profile/tile-studio.svg" width="49%" alt="INF.STUDIO: architecture and interaction."></a>
-  <a href="https://altn.vision"><img src="assets/profile/tile-demos.svg" width="49%" alt="Worlds and films rendered from code."></a>
+  <a href="https://altn.vision"><img src="assets/profile/card-studio.webp" width="49%" alt="INF.STUDIO: architecture, spatial interfaces and field work."></a>
+  <a href="https://altn.vision"><img src="assets/profile/card-worlds.webp" width="49%" alt="Worlds in code: renders, films and small worlds built from geometry and light."></a>
 </p>
 
 ## About
