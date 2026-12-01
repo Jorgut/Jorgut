@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Kaspian: architecture, agent systems and local tools. Blueprint-style hero with a line drawing of a spatial system.">
+  <title>Kaspian — architecture, agent systems, local tools</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#082536"/>
+      <stop offset="0.55" stop-color="#0a2f42"/>
+      <stop offset="1" stop-color="#0e3b4b"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#78dcff" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.78" cy="0.12" r="0.8">
+      <stop offset="0" stop-color="#2fd0e6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#2fd0e6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .draw { pathLength: 1; stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 2.6s cubic-bezier(.2,.7,.2,1) forwards; }
+    .draw.d2 { animation-delay: .25s; }
+    .draw.d3 { animation-delay: .5s; }
+    .node { opacity: 0; animation: node 0.8s ease 1.4s forwards; }
+    .node.d2 { animation-delay: 1.7s; }
+    .node.d3 { animation-delay: 2s; }
+    .fade { opacity: 0; animation: fade 1s ease .3s forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes node { to { opacity: 1; } }
+    @keyframes fade { to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .draw, .node, .fade { animation: none; stroke-dashoffset: 0; opacity: 1; }
+    }
+    text { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#grid)"/>
+  <rect width="1200" height="420" fill="url(#glow)"/>
+  <g transform="translate(52 58)">
+    <text x="0" y="0" fill="#7ee7ff" font-size="12" letter-spacing="3.2" font-weight="500">ARCHITECTURE · AGENT SYSTEMS · LOCAL TOOLS</text>
+    <text x="0" y="82" fill="#eefcff" font-size="76" letter-spacing="-2.8" font-weight="650">Kaspian</text>
+    <text x="0" y="124" fill="#b9dbe6" font-size="16" font-weight="400">Architect by training. I build tools that make coding</text>
+    <text x="0" y="148" fill="#b9dbe6" font-size="16" font-weight="400">agents legible, local, and useful — and occasionally</text>
+    <text x="0" y="172" fill="#b9dbe6" font-size="16" font-weight="400">render worlds and films in code.</text>
+    <g transform="translate(0 214)" font-size="12.5" font-weight="500">
+      <g fill="#c8f5ff"><rect width="118" height="30" rx="15" fill="#7ee7ff" fill-opacity="0.07" stroke="#7ee7ff" stroke-opacity="0.35"/><text x="18" y="20">Skill Atlas</text></g>
+      <g transform="translate(128 0)" fill="#c8f5ff"><rect width="102" height="30" rx="15" fill="#7ee7ff" fill-opacity="0.07" stroke="#7ee7ff" stroke-opacity="0.35"/><text x="18" y="20">FlowCue</text></g>
+      <g transform="translate(240 0)" fill="#c8f5ff"><rect width="120" height="30" rx="15" fill="#7ee7ff" fill-opacity="0.07" stroke="#7ee7ff" stroke-opacity="0.35"/><text x="18" y="20">INF.STUDIO</text></g>
+      <g transform="translate(370 0)" fill="#c8f5ff"><rect width="100" height="30" rx="15" fill="#7ee7ff" fill-opacity="0.07" stroke="#7ee7ff" stroke-opacity="0.35"/><text x="18" y="20">altn.vision</text></g>
+    </g>
+    <text x="0" y="330" fill="#6cb5c6" font-size="10.5" letter-spacing="2.1">ATLAS / LOCAL-FIRST / OPEN TOOLS</text>
+  </g>
+  <g transform="translate(700 25) scale(0.94)">
+    <g fill="none" stroke="#7ee7ff" stroke-opacity="0.58" stroke-width="1.5" stroke-linejoin="round">
+      <path class="draw" d="M120 300 L250 225 L420 245 L520 185 L690 220 L780 150 M250 225 L250 110 L390 70 L470 128 L470 245 M470 128 L600 98 L690 150 L690 220 M520 185 L520 275 L420 312 L250 300"/>
+      <path class="draw d2" d="M300 245 L300 148 L390 110 M520 230 L520 165 M620 200 L620 155 L690 145 M780 150 L850 120 L850 70"/>
+      <path class="draw d3" d="M120 300 L120 180 L250 110 M690 220 L790 200 L850 120"/>
+    </g>
+    <g fill="#7ee7ff">
+      <circle class="node" cx="250" cy="225" r="5"/><circle class="node d2" cx="470" cy="128" r="5"/>
+      <circle class="node d2" cx="520" cy="185" r="5"/><circle class="node d3" cx="690" cy="220" r="5"/>
+      <circle class="node d3" cx="850" cy="120" r="5"/>
+    </g>
+    <g fill="none" stroke="#7ee7ff" stroke-opacity="0.18" stroke-width="1">
+      <path d="M80 360 H860"/><path d="M80 382 H650"/>
+    </g>
+  </g>
+</svg>
