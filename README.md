@@ -13,9 +13,7 @@
 
 <p align="center"><a href="https://github.com/Jorgut/flowcue"><img src="assets/profile/card-flowcue.webp" width="100%" alt="FlowCue: queue and review Codex tasks from the macOS menu bar."></a></p>
 
-<p align="center"><a href="https://altn.vision"><img src="assets/profile/card-studio.webp" width="100%" alt="INF.STUDIO: architecture, spatial interfaces and field work."></a></p>
-
-<p align="center"><a href="https://altn.vision"><img src="assets/profile/card-worlds.webp" width="100%" alt="Worlds in code: renders, films and small worlds built from geometry and light."></a></p>
+<p align="center"><a href="https://github.com/Jorgut/architecture-design-skills"><img src="assets/profile/card-design-worlds.gif" width="100%" alt="Design Worlds: architectural design skills that compile code into pixels and an isometric voxel model."></a></p>
 
 ## About
 
