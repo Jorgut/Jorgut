@@ -15,10 +15,6 @@
   <a href="https://github.com/Jorgut/architecture-design-skills"><img src="assets/profile/card-design-in-code.gif" width="32%" alt="Design in code: code becomes pixels, particles, and an isometric city model."></a>
 </p>
 
-<p align="center"><a href="https://github.com/Jorgut/flowcue"><img src="assets/profile/card-flowcue.webp" width="100%" alt="FlowCue: queue and review Codex tasks from the macOS menu bar."></a></p>
-
-<p align="center"><a href="https://github.com/Jorgut/architecture-design-skills"><img src="assets/profile/card-design-worlds.gif" width="100%" alt="Design Worlds: architectural design skills that compile code into pixels and an isometric voxel model."></a></p>
-
 ## About
 
 Architect by training. I build tools that make coding agents legible, local, and useful — and occasionally render worlds and films in code.
