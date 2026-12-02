@@ -10,8 +10,8 @@
 ## Projects
 
 <p align="center">
-  <a href="https://github.com/Jorgut/skill-atlas"><img src="assets/profile/card-skill-atlas.webp" width="32%" alt="Skill Atlas: local-first agent environment terminal scan."></a>&nbsp;
-  <a href="https://github.com/Jorgut/flowcue"><img src="assets/profile/card-flowcue.webp" width="32%" alt="FlowCue: menu bar queue for Codex tasks."></a>&nbsp;
+  <a href="https://github.com/Jorgut/skill-atlas"><img src="assets/profile/card-skill-atlas.gif" width="32%" alt="Skill Atlas: local-first agent environment terminal scan."></a>&nbsp;
+  <a href="https://github.com/Jorgut/flowcue"><img src="assets/profile/card-flowcue.gif" width="32%" alt="FlowCue: menu bar queue for Codex tasks."></a>&nbsp;
   <a href="https://github.com/Jorgut/architecture-design-skills"><img src="assets/profile/card-design-in-code.gif" width="32%" alt="Design in code: code becomes pixels, particles, and an isometric city model."></a>
 </p>
 
