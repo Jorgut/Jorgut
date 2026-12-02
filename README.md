@@ -20,7 +20,8 @@
 Architect by training. I build tools that make coding agents legible, local, and useful — and occasionally render worlds and films in code.
 
 - **Skill Atlas** — a local-first agent environment atlas: what agents see, what they load, where copies drift, what is local.
-- **FlowCue** — a menu bar workflow for queuing and reviewing Codex tasks.
-- **INF.STUDIO / altn.vision** — architecture, spatial interfaces, and experiments in code.
+- **FlowCue** — a menu bar workflow for capturing ideas and queuing Codex tasks.
+- **Design in code** — architecture design skills that compile a brief into pixels, particles, and isometric spatial models.
+- **Folio** — editorial design intelligence for presentations, portfolios, and multi-format layout.
 
 <sub>Open source, local-first, no trackers.</sub>
